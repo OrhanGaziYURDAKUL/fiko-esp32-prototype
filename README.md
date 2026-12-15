@@ -20,4 +20,4 @@ ESP32 (ESP-32S) ve 0.96" I2C OLED ekran kullanılarak geliştirilmiş, butonlu, 
 
 | Sayfa 1/3 (Açılış Ekranı) | Sayfa 2/3 (Prototip Tanıtımı) |
 | :---: | :---: |
-| ![Prototip 1](prototype_1.jpg) | ![Prototip 2](prototype_2.jpg) |
+| ![Prototip 1](prototype_photo.jpg.jpeg) | ![Prototip 2](prototype_2.jpg.jpeg) |
