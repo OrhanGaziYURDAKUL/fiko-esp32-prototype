@@ -15,3 +15,9 @@ ESP32 (ESP-32S) ve 0.96" I2C OLED ekran kullanılarak geliştirilmiş, butonlu, 
 | OLED `SDA` | `GPIO 21` | I2C Veri Hattı |
 | Pushbutton (1. Bacak) | `GPIO 15` | Dahili Pull-Up Girişi |
 | Pushbutton (2. Bacak) | `GND` | Ortak Toprak |
+
+## Gerçek Donanım Prototipi
+
+| Sayfa 1/3 (Açılış Ekranı) | Sayfa 2/3 (Prototip Tanıtımı) |
+| :---: | :---: |
+| ![Prototip 1](prototype_1.jpg) | ![Prototip 2](prototype_2.jpg) |
